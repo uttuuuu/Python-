@@ -1,0 +1,17 @@
+"""
+Wap that can check whether a string is palindrome
+or not
+eg- madam,racecar,abba,malayalam
+"""
+
+s = input("Enter the string:-")
+flag = True
+
+for i in range(0,len(s)//2):
+    if s[i] != s[len(s)-i-1]:
+        flag = False
+        print("Not a palindrome")
+        break
+
+if flag:
+    print("Palindrome")
